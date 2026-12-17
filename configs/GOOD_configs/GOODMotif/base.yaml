@@ -1,0 +1,9 @@
+includes:
+  - ../base.yaml
+dataset:
+  generate: false
+model:
+  model_layer: 3
+  global_pool: mean
+train:
+  num_steps: 10

@@ -1,0 +1,16 @@
+includes:
+  - base.yaml
+model:
+  model_name: SPAvGIN
+ood:
+  ood_alg: SPA
+  ood_param: -1.
+  extra_param:
+    - 0.1
+    - 0.9
+train:
+  max_epoch: 500
+  lr: 1e-3
+  mile_stones: [300]
+
+
