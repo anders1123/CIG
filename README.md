@@ -1,3 +1,5 @@
+# Official Implementation for KDD'27 "Causal Subgraph Identification with Minimal Assumptions: A Unified Principle for Graph Generalization"
+
 ## Setup
 - Install PyTorch (>=1.6.0), PyG (>=2.0), and RDKit (>=2020.09.5). We suggest PyTorch (==1.10.1), PyG (==2.0.3), RDKit (==2020.09.5).
 - Setup GOOD: 
